@@ -3,6 +3,12 @@
 <head>
   <meta charset="utf-8">
   <title>Bundled Page</title>
+  <script>
+    if(sessionStorage.getItem('__pw_ok')!=='1'){
+      document.write('<!DOCTYPE html><html><head><meta charset="utf-8"><style>*{margin:0;padding:0;box-sizing:border-box}body{background:#101010;display:flex;align-items:center;justify-content:center;min-height:100vh;font-family:-apple-system,BlinkMacSystemFont,sans-serif}input{background:#1e1e1e;border:1px solid #333;border-radius:8px;color:#fff;font-size:15px;padding:12px 16px;outline:none;width:220px;text-align:center}input:focus{border-color:#148770}button{background:#148770;border:none;border-radius:8px;color:#fff;cursor:pointer;font-size:14px;padding:10px 28px;margin-top:4px}button:hover{background:#0f6b58}.err{color:#ff6b6b;font-size:13px;min-height:18px;margin:8px 0}</style></head><body><div style="text-align:center"><svg style="width:48px;height:32px;margin-bottom:28px" viewBox="0 0 289 195" xmlns="http://www.w3.org/2000/svg"><path d="M0 194.303H52.3011L149.771 78.2735L92.0052 0H32.769L97.4702 78.2735L0 194.303Z" fill="#148770"/><path d="M288.829 0L236.528 0L138.858 116.03L198.084 194.303H258.581L191.159 116.03L288.829 0Z" fill="#148770"/></svg><br><input id="p" type="password" placeholder="Enter password" autofocus onkeydown="if(event.key===\'Enter\')chk()"><div class="err" id="e"></div><button onclick="chk()">Continue</button></div><script>function chk(){if(document.getElementById(\'p\').value===\'elden\'){sessionStorage.setItem(\'__pw_ok\',\'1\');window.location.reload();}else{document.getElementById(\'e\').textContent=\'Incorrect password\';document.getElementById(\'p\').value=\'\';document.getElementById(\'p\').focus();}}<\/script></body></html>');
+      document.close();
+    }
+  </script>
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
     body { background: #101010; display: flex; align-items: center; justify-content: center; min-height: 100vh; font-family: -apple-system, BlinkMacSystemFont, sans-serif; }
@@ -19,39 +25,6 @@
   </noscript>
 </head>
 <body>
-  <div id="__pw_gate" style="position:fixed;inset:0;z-index:99999;background:#101010;display:flex;align-items:center;justify-content:center;font-family:-apple-system,BlinkMacSystemFont,sans-serif;">
-    <div style="text-align:center;">
-      <svg style="width:48px;height:32px;margin-bottom:28px;opacity:0.9" viewBox="0 0 289 195" xmlns="http://www.w3.org/2000/svg"><path d="M0 194.303H52.3011L149.771 78.2735L92.0052 0H32.769L97.4702 78.2735L0 194.303Z" fill="#148770"/><path d="M288.829 0L236.528 0L138.858 116.03L198.084 194.303H258.581L191.159 116.03L288.829 0Z" fill="#148770"/></svg>
-      <div style="margin-bottom:20px;">
-        <input id="__pw_input" type="password" placeholder="Enter password" autofocus
-          style="background:#1e1e1e;border:1px solid #333;border-radius:8px;color:#fff;font-size:15px;padding:12px 16px;outline:none;width:220px;text-align:center;"
-          onkeydown="if(event.key==='Enter')__pw_check()">
-      </div>
-      <div id="__pw_err" style="color:#ff6b6b;font-size:13px;min-height:18px;margin-bottom:12px;"></div>
-      <button onclick="__pw_check()"
-        style="background:#148770;border:none;border-radius:8px;color:#fff;cursor:pointer;font-size:14px;padding:10px 28px;">
-        Continue
-      </button>
-    </div>
-  </div>
-  <script>
-    (function(){
-      if(sessionStorage.getItem('__pw_ok')==='1'){
-        document.getElementById('__pw_gate').style.display='none';
-      }
-    })();
-    function __pw_check(){
-      var v=document.getElementById('__pw_input').value;
-      if(v==='elden'){
-        sessionStorage.setItem('__pw_ok','1');
-        document.getElementById('__pw_gate').style.display='none';
-      } else {
-        document.getElementById('__pw_err').textContent='Incorrect password';
-        document.getElementById('__pw_input').value='';
-        document.getElementById('__pw_input').focus();
-      }
-    }
-  </script>
   <div id="__bundler_thumbnail">
   <svg viewBox="0 0 289 195" xmlns="http://www.w3.org/2000/svg">
     <path d="M0 194.303H52.3011L149.771 78.2735L92.0052 0H32.769L97.4702 78.2735L0 194.303Z" fill="#148770"></path>
